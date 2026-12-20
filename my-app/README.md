@@ -1,16 +1,49 @@
-# React + Vite
+# Expense Tracker — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive web interface for tracking daily expenses, built with **React** and **Vite**. This application connects to a Java Spring Boot REST API to add, view, edit, and delete expense records.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Add Expenses:** Record new expenses with title, amount, category, payment mode, date, merchant name, location, and description.
+- **View All Expenses:** View saved expense records in an organized table layout.
+- **Edit & Update:** Modify existing expense entries with pre-filled forms.
+- **Delete Expenses:** Remove unwanted or outdated expense records.
+- **Smooth Navigation:** Client-side routing powered by React Router.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
+- **Framework:** React (with Vite)
+- **Routing:** React Router DOM
+- **HTTP Client:** Axios
+- **Styling:** CSS
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Prerequisites
+Before running this project, make sure you have installed:
+1. **Node.js** (v18 or higher) and **npm**
+2. The **Expense Tracker Backend** running locally on port `9998`
+
+---
+
+## Getting Started
+
+1. **Clone the Repository**
+   git clone https://github.com
+
+2. **Navigate to the React App Folder**
+   cd YOUR-FRONTEND-REPO-NAME/my-app
+
+3. **Install Dependencies**
+   npm install
+
+4. **Verify the Backend API URL**
+   Open `src/service.jsx` (or `src/Services.jsx`) and make sure the Axios base URL points to `http://localhost:9998`.
+
+5. **Start the Development Server**
+   npm run dev
+
+6. **Open in Your Browser**
+   Click or visit the local link shown in your terminal (usually `http://localhost:5173`).
